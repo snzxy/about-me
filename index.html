@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Biodata Diri — Perkenalan</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;500;600;700;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="is-loading">
+
+  <!-- Floating background shapes -->
+  <div class="bg-fx" aria-hidden="true">
+    <span class="orb orb--red"></span>
+    <span class="orb orb--blue"></span>
+    <span class="orb orb--navy"></span>
+    <div class="grid-overlay"></div>
+  </div>
+
+  <!-- ============ HERO ============ -->
+  <header class="hero" id="hero">
+    <div class="hero__inner">
+      <div class="hero__text" data-reveal>
+        <p class="eyebrow"><span class="eyebrow__dot"></span> Perkenalan Diri</p>
+        <h1 class="hero__name">Mi'raj ikhsani<span class="text-accent"></span></h1>
+        <p class="hero__status">Pelajar &nbsp;•&nbsp; Kelas XI &nbsp;•&nbsp; SMA negeri 1 ciranjang</p>
+        <p class="hero__intro">
+          Halo! Saya siswa SMA 1 ciranjang, saya suka belajar otodidak di bidang IT seperti rekayasa perangkat lunak yang senang membangun
+          hal-hal kecil di layar — dari baris kode sampai antarmuka yang rapi.
+          Rasa ingin tahu adalah bahan bakar utama saya untuk terus belajar.
+        </p>
+        <div class="hero__actions">
+          <a href="#biodata" class="btn btn--primary" data-ripple>
+            Lihat Biodata
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="M12 4v16m0 0l-6-6m6 6l6-6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a>
+          <a href="#motto" class="btn btn--ghost" data-ripple>Motto Hidup</a>
+        </div>
+      </div>
+
+      <div class="hero__portrait" data-reveal data-reveal-delay="1">
+        <div class="portrait-card glass">
+          <div class="portrait-glow"></div>
+          <img src="sanzz.jpg" alt="Foto Profil" class="portrait-avatar">
+            <defs>
+              <linearGradient id="avatarGrad" x1="0" y1="0" x2="240" y2="240" gradientUnits="userSpaceOnUse">
+                <stop stop-color="#4A6FA0"/>
+                <stop offset="1" stop-color="#C9A063"/>
+              </linearGradient>
+            </defs>
+            <circle cx="120" cy="120" r="118" stroke="url(#avatarGrad)" stroke-width="2" opacity="0.5"/>
+            <circle cx="120" cy="94" r="38" fill="url(#avatarGrad)" opacity="0.9"/>
+            <path d="M46 208c6-46 40-70 74-70s68 24 74 70" stroke="url(#avatarGrad)" stroke-width="3" fill="none" opacity="0.9"/>
+            <path d="M46 208c6-46 40-70 74-70s68 24 74 70" fill="url(#avatarGrad)" opacity="0.15"/>
+          </svg>
+          <div class="portrait-tag">MFA</div>
+        </div>
+        <div class="portrait-badge glass">
+          <span class="badge-pulse"></span> Available to learn
+        </div>
+      </div>
+    </div>
+
+    <button class="scroll-hint" data-scroll-target="#biodata" aria-label="Gulir ke bawah">
+      <span></span>
+    </button>
+  </header>
+
+  <main>
+    <!-- ============ BIODATA ============ -->
+    <section class="section" id="biodata">
+      <div class="section__head" data-reveal>
+        <p class="eyebrow"><span class="eyebrow__dot"></span> Data Diri</p>
+        <h2 class="section__title">Biodata Lengkap</h2>
+      </div>
+
+      <div class="biodata-card glass" data-reveal>
+        <div class="biodata-grid">
+
+          <div class="biodata-item">
+            <div class="biodata-icon"><svg viewBox="0 0 24 24" fill="none"><path d="M12 12a4 4 0 100-8 4 4 0 000 8zM4 21c0-4 4-7 8-7s8 3 8 7" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></div>
+            <div><span class="biodata-label">Nama Lengkap</span><span class="biodata-value">Mi'raj ikhsani</span></span></div>
+          </div>
+
+          <div class="biodata-item">
+            <div class="biodata-icon"><svg viewBox="0 0 24 24" fill="none"><path d="M12 21s7-6.1 7-11a7 7 0 10-14 0c0 4.9 7 11 7 11z" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="10" r="2.3" stroke="currentColor" stroke-width="1.8"/></svg></div>
+            <div><span class="biodata-label">Tempat, Tanggal Lahir</span><span class="biodata-value">cianjur, 03 juli 2010</span></div>
+          </div>
+
+          <div class="biodata-item">
+            <div class="biodata-icon"><svg viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="1.8"/><path d="M12 7v5l3 3" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></div>
+            <div><span class="biodata-label">Umur</span><span class="biodata-value">16 Tahun</span></div>
+          </div>
+
+          <div class="biodata-item">
+            <div class="biodata-icon"><svg viewBox="0 0 24 24" fill="none"><circle cx="12" cy="8" r="4" stroke="currentColor" stroke-width="1.8"/><path d="M6 21c0-3.3 2.7-6 6-6s6 2.7 6 6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></div>
+            <div><span class="biodata-label">Jenis Kelamin</span><span class="biodata-value">Laki-laki</span></div>
+          </div>
+
+          <div class="biodata-item">
+            <div class="biodata-icon"><svg viewBox="0 0 24 24" fill="none"><path d="M12 2l7 4v6c0 5-3.5 8.5-7 10-3.5-1.5-7-5-7-10V6l7-4z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg></div>
+            <div><span class="biodata-label">Agama</span><span class="biodata-value">Islam</span></div>
+          </div>
+
+          <div class="biodata-item">
+            <div class="biodata-icon"><svg viewBox="0 0 24 24" fill="none"><path d="M3 11l9-7 9 7" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M5 10v10h14V10" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg></div>
+            <div><span class="biodata-label">Alamat</span><span class="biodata-value">kec.haurwangi, desa.mekarwangi<br> cianjur, jawa barat</span></div>
+          </div>
+
+          <div class="biodata-item">
+            <div class="biodata-icon"><svg viewBox="0 0 24 24" fill="none"><path d="M4 5c0-1 1-1 1-1h3l2 5-2 1c1 3 3 5 6 6l1-2 5 2s0 1-1 1c-1 2-4 2-7 1-4-1.5-7.5-5-9-9C1 9 3 6 4 5z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg></div>
+            <div><span class="biodata-label">Nomor HP</span><span class="biodata-value">0831-9846-8175</span></div>
+          </div>
+
+          <div class="biodata-item">
+            <div class="biodata-icon"><svg viewBox="0 0 24 24" fill="none"><rect x="3" y="5" width="18" height="14" rx="2" stroke="currentColor" stroke-width="1.8"/><path d="M3 7l9 6 9-6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+            <div><span class="biodata-label">Email</span><span class="biodata-value">mirajikhsani375@gmail.com</span></div>
+          </div>
+
+          <div class="biodata-item">
+            <div class="biodata-icon"><svg viewBox="0 0 24 24" fill="none"><path d="M12 3l9 4.5-9 4.5-9-4.5L12 3z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M6 10.5V16c0 1.5 2.7 3 6 3s6-1.5 6-3v-5.5" stroke="currentColor" stroke-width="1.8"/></svg></div>
+            <div><span class="biodata-label">Sekolah</span><span class="biodata-value">SMA negeri 1 ciranjang</span></div>
+          </div>
+
+          <div class="biodata-item">
+            <div class="biodata-icon"><svg viewBox="0 0 24 24" fill="none"><path d="M4 19V6a2 2 0 012-2h9l5 5v10a2 2 0 01-2 2H6a2 2 0 01-2-2z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M9 14h6M9 17h6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></div>
+            <div><span class="biodata-label">Kelas</span><span class="biodata-value">XI IPS 2</span></div>
+          </div>
+
+          <div class="biodata-item">
+            <div class="biodata-icon"><svg viewBox="0 0 24 24" fill="none"><path d="M12 21c-4-3-8-6.5-8-11a5 5 0 019-3 5 5 0 019 3c0 4.5-4 8-8 11z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg></div>
+            <div><span class="biodata-label">Hobi</span><span class="biodata-value">Coding &amp; Desain UI</span></div>
+          </div>
+
+          <div class="biodata-item biodata-item--wide">
+            <div class="biodata-icon"><svg viewBox="0 0 24 24" fill="none"><path d="M12 2l2.6 6.2L21 9l-5 4.4L17.4 21 12 17.3 6.6 21 8 13.4 3 9l6.4-.8L12 2z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg></div>
+            <div><span class="biodata-label">Cita-cita</span><span class="biodata-value">Menjadi Software Engineer / Product Designer profesional</span></div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ RIWAYAT PENDIDIKAN ============ -->
+    <section class="section" id="pendidikan">
+      <div class="section__head" data-reveal>
+        <p class="eyebrow"><span class="eyebrow__dot"></span> Jejak Belajar</p>
+        <h2 class="section__title">Riwayat Pendidikan</h2>
+      </div>
+
+      <div class="timeline">
+        <div class="timeline__line"></div>
+
+        <div class="timeline__item" data-reveal>
+          <div class="timeline__node"></div>
+          <div class="timeline__card glass">
+            <span class="timeline__year">2017 — 2022</span>
+            <h3 class="timeline__school">SD Negeri cipeuyeum 4</h3>
+            <p class="timeline__desc">Belum terjun ke dunia IT ini, bahkan belum tau. karna cita-cita saya pas sd menjadi polisi/tentara</p>
+          </div>
+        </div>
+
+        <div class="timeline__item" data-reveal>
+          <div class="timeline__node"></div>
+          <div class="timeline__card glass">
+            <span class="timeline__year">2022 — 2026</span>
+            <h3 class="timeline__school">MtsS Al-mukhtariyah rajamandala</h3>
+            <p class="timeline__desc">Mulai tahu dan belajar tentang IT, komputer, dasar-dasar pemrograman secara otodidak lihat dari medsos, youtoube dan sumber-sumber yg terpercaya.</p>
+          </div>
+        </div>
+
+        <div class="timeline__item" data-reveal>
+          <div class="timeline__node timeline__node--active"></div>
+          <div class="timeline__card glass">
+            <span class="timeline__year">2026 — Sekarang</span>
+            <h3 class="timeline__school">SMA negeri 1 ciranjang</h3>
+            <p class="timeline__desc">Mulai fokus belajar Rekayasa Perangkat Lunak, fokus pada pengembangan web dan desain antarmuka, juga pemanfaatan AI ataupun automation AI.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ HOBI ============ -->
+    <section class="section" id="hobi">
+      <div class="section__head" data-reveal>
+        <p class="eyebrow"><span class="eyebrow__dot"></span> Waktu Luang</p>
+        <h2 class="section__title">Hobi &amp; Ketertarikan</h2>
+      </div>
+
+      <div class="hobby-grid">
+        <div class="hobby-card glass" data-reveal>
+          <div class="hobby-icon"><svg viewBox="0 0 24 24" fill="none"><path d="M8 9l-5 3 5 3M16 9l5 3-5 3M14 5l-4 14" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+          <h3>Coding</h3>
+          <p>Membangun website dan aplikasi kecil untuk belajar hal baru.</p>
+        </div>
+
+        <div class="hobby-card glass" data-reveal data-reveal-delay="1">
+          <div class="hobby-icon"><svg viewBox="0 0 24 24" fill="none"><rect x="2" y="7" width="20" height="12" rx="3" stroke="currentColor" stroke-width="1.8"/><circle cx="8" cy="13" r="1.4" fill="currentColor"/><path d="M14 11v4M16 13h4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></div>
+          <h3>Bermain Game</h3>
+          <p>Menikmati game strategi dan simulasi di waktu senggang.</p>
+        </div>
+
+        <div class="hobby-card glass" data-reveal data-reveal-delay="2">
+          <div class="hobby-icon"><svg viewBox="0 0 24 24" fill="none"><path d="M4 19.5A2.5 2.5 0 016.5 17H20" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 014 19.5v-15A2.5 2.5 0 016.5 2z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg></div>
+          <h3>Membaca</h3>
+          <p>Menyukai buku pengembangan diri dan teknologi.</p>
+        </div>
+
+        <div class="hobby-card glass" data-reveal>
+          <div class="hobby-icon"><svg viewBox="0 0 24 24" fill="none"><path d="M12 2l3 6 6 1-4.5 4.5L18 20l-6-3-6 3 1.5-6.5L3 9l6-1 3-6z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg></div>
+          <h3>Desain</h3>
+          <p>Merancang tampilan antarmuka yang rapi dan enak dipakai.</p>
+        </div>
+
+        <div class="hobby-card glass" data-reveal data-reveal-delay="1">
+          <div class="hobby-icon"><svg viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="1.8"/><path d="M3 12h18M12 3c2.5 2.5 3.8 5.7 3.8 9s-1.3 6.5-3.8 9c-2.5-2.5-3.8-5.7-3.8-9S9.5 5.5 12 3z" stroke="currentColor" stroke-width="1.6"/></svg></div>
+          <h3>Olahraga</h3>
+          <p>Rutin bermain futsal bersama teman setiap akhir pekan.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ MOTTO ============ -->
+    <section class="section section--motto" id="motto">
+      <div class="motto-card glass" data-reveal>
+        <svg class="motto-quote" viewBox="0 0 24 24" fill="currentColor"><path d="M7 7h5v5c0 3-2 5-5 5v-2c1.5 0 3-1 3-3H7V7zM14 7h5v5c0 3-2 5-5 5v-2c1.5 0 3-1 3-3h-3V7z"/></svg>
+        <p class="motto-text">Kesuksesan dimulai dari keberanian, selalu ingin belajar hal-hal baru dan dibarengi dengan disiplin, terus belajar dan tidak mudah menyerah.</p>
+        <span class="motto-author">— Sanzz</span>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer">
+    <div class="footer__inner">
+      <p class="footer__name">Mi'raj ikhsani</p>
+      <p class="footer__year">&copy; <span id="year"></span></p>
+      <p class="footer__thanks">Terima kasih telah mengunjungi halaman biodata saya.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
